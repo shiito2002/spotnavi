@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/bg" android:orientation="horizontal">
+    <FrameLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+        <jp.spotnavi.app.TileMapView android:id="@+id/map" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="地図" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="end|top" android:layout_margin="10dp" android:orientation="vertical">
+            <Button android:id="@+id/zoomIn" style="@style/Btn" android:background="@drawable/btn_map" android:layout_width="52dp" android:layout_height="52dp" android:minWidth="0dp" android:text="＋" android:contentDescription="拡大" />
+            <Button android:id="@+id/zoomOut" style="@style/Btn" android:background="@drawable/btn_map" android:layout_width="52dp" android:layout_height="52dp" android:layout_marginTop="6dp" android:minWidth="0dp" android:text="－" android:contentDescription="縮小" />
+        </LinearLayout>
+        <Button android:id="@+id/follow" style="@style/Btn" android:background="@drawable/btn_map" android:layout_width="wrap_content" android:layout_height="48dp" android:layout_gravity="end|bottom" android:layout_margin="10dp" android:paddingStart="14dp" android:paddingEnd="14dp" android:text="現在地へ" android:visibility="gone" />
+        <TextView android:id="@+id/credit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="start|bottom" android:background="@color/card" android:paddingStart="6dp" android:paddingEnd="6dp" android:text="地図：国土地理院" android:textColor="@color/ink_sub" android:textSize="11sp" />
+    </FrameLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="56dp" android:gravity="center_vertical" android:orientation="horizontal" android:paddingStart="16dp" android:paddingEnd="8dp">
+            <TextView android:id="@+id/status" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:textColor="@color/ink" android:textSize="17sp" android:textStyle="bold" />
+            <Button android:id="@+id/settings" style="@style/Btn" android:layout_width="wrap_content" android:layout_height="48dp" android:minWidth="72dp" android:text="@string/settings" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="@color/card" android:orientation="vertical" android:padding="16dp">
+            <TextView android:id="@+id/kind" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/ink_sub" android:textSize="14sp" />
+            <TextView android:id="@+id/name" android:layout_width="match_parent" android:layout_height="wrap_content" android:ellipsize="end" android:maxLines="2" android:textColor="@color/ink" android:textSize="24sp" android:textStyle="bold" />
+            <ScrollView android:id="@+id/scroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="6dp">
+                <TextView android:id="@+id/text" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.25" android:textColor="@color/ink" android:textSize="16sp" />
+            </ScrollView>
+            <LinearLayout android:id="@+id/controls" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:orientation="horizontal">
+                <Button android:id="@+id/stop" style="@style/Btn" android:layout_width="0dp" android:layout_weight="1" android:text="止める" />
+                <Button android:id="@+id/pause" style="@style/Btn" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="8dp" android:text="一時停止" />
+                <Button android:id="@+id/next" style="@style/Btn" android:layout_width="0dp" android:layout_weight="1" android:layout_marginStart="8dp" android:text="次へ" />
+            </LinearLayout>
+            <Button android:id="@+id/start" style="@style/Btn.Main" android:layout_width="match_parent" android:layout_marginTop="10dp" android:text="案内を始める" />
+            <Button android:id="@+id/demo" style="@style/Btn" android:layout_width="match_parent" android:layout_marginTop="8dp" android:text="家で試す（お試し走行）" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

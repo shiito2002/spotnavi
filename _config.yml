@@ -1,0 +1,5 @@
+# 配布ページ（GitHub Pages）の設定
+title: 観光スポットナビ
+description: ドライブ中、観光スポットに近づくと声で解説してくれるAndroidアプリ（北海道版）
+lang: ja
+exclude: [app, tools, build.gradle.kts, settings.gradle.kts, gradle.properties]
